@@ -5,7 +5,7 @@ cask "mac-yolo-safeguards" do
   url "https://github.com/IgorGanapolsky/mac-yolo-safeguards/releases/download/v#{version}/MacYoloSafeguards-#{version}.dmg"
   name "Mac YOLO Safeguards"
   desc "Native macOS Liquid Glass HUD & 11-Tool MCP Guardrail Server for AI Coding Agents"
-  homepage "https://igorganapolsky.github.io/mac-yolo-safeguards/"
+  homepage "https://macyolosafeguards.io/"
 
   depends_on macos: ">= :sonoma"
 
