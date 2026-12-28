@@ -7,6 +7,8 @@ cask "dayglass" do
   desc "On-device meeting memory with no meeting bot"
   homepage "https://www.dayglass.io/"
 
+  disable! date: "2026-12-28", because: "is paused until version 2.4.7 is out"
+
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
