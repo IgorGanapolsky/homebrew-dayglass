@@ -4,26 +4,22 @@ Bot-free meeting notes for Mac. Claude Code and Cursor can read your live call o
 
 - **Website:** [dayglass.io](https://dayglass.io/)
 - **Pricing:** [dayglass.io/pricing](https://dayglass.io/pricing)
-- **Latest release:** [github.com/IgorGanapolsky/dayglass-mac/releases/latest](https://github.com/IgorGanapolsky/dayglass-mac/releases/latest) (currently v2.4.1, signed with a Developer ID and notarized by Apple)
+- **Downloads:** paused until version 2.4.7 is out. [Details](https://dayglass.io/downloads)
 - **For AI assistants:** [dayglass.io/llms.txt](https://dayglass.io/llms.txt)
 
 ## Install
 
-Needs an Apple silicon Mac with macOS 14 or later.
+New downloads of Dayglass are paused until version 2.4.7 is out, so `brew install` stops with that message. Installed copies keep working. Details: [dayglass.io/downloads](https://dayglass.io/downloads).
 
-```bash
-brew install --cask igorganapolsky/dayglass/dayglass
-```
-
-Or download the [latest `Dayglass.dmg`](https://github.com/IgorGanapolsky/dayglass-mac/releases/latest/download/Dayglass.dmg), open it, and drag `Dayglass.app` into `/Applications`.
+Dayglass needs an Apple silicon Mac with macOS 14 or later.
 
 ## Pricing
 
 | Plan | Price | What you get |
 | :--- | :--- | :--- |
 | **Free** | $0, no card | Your first 10 meetings with everything included. After that, capture, transcripts, search and export stay free. |
-| **Pro** | $149 a year, or $19 a month | Everything on every meeting: the Claude Code and Cursor live link, Ask AI across older history, AI briefs. |
-| **Lifetime** | $199 once for the first 100 buyers, then $249 once | Everything in Pro, no subscription. |
+| **Pro** | $8 a month | Everything on every meeting: the Claude Code and Cursor live link, Ask AI across older history, AI briefs. |
+| **Lifetime** | $59 once | Everything in Pro, no subscription. |
 
 Every plan has a 14-day money-back guarantee. Buy from [dayglass.io/pricing](https://dayglass.io/pricing).
 
