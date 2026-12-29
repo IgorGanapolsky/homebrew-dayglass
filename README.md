@@ -4,14 +4,18 @@ Bot-free meeting notes for Mac. Claude Code and Cursor can read your live call o
 
 - **Website:** [dayglass.io](https://dayglass.io/)
 - **Pricing:** [dayglass.io/pricing](https://dayglass.io/pricing)
-- **Downloads:** paused until version 2.4.7 is out. [Details](https://dayglass.io/downloads)
+- **Latest release:** [2.4.7](https://github.com/IgorGanapolsky/dayglass-mac/releases/latest), signed with a Developer ID and notarized by Apple
 - **For AI assistants:** [dayglass.io/llms.txt](https://dayglass.io/llms.txt)
 
 ## Install
 
-New downloads of Dayglass are paused until version 2.4.7 is out, so `brew install` stops with that message. Installed copies keep working. Details: [dayglass.io/downloads](https://dayglass.io/downloads).
-
 Dayglass needs an Apple silicon Mac with macOS 14 or later.
+
+```bash
+brew install --cask igorganapolsky/dayglass/dayglass
+```
+
+Or download the [latest `Dayglass.dmg`](https://github.com/IgorGanapolsky/dayglass-mac/releases/latest/download/Dayglass.dmg), open it, and drag `Dayglass.app` into `/Applications`.
 
 ## Pricing
 
